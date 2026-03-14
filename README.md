@@ -115,4 +115,3 @@ Recommended protections include:
 - AI red teaming
 - prompt injection analysis
 - generative AI risk assessment
-- 
